@@ -1,5 +1,5 @@
 ## Hi there, I'm Adam 
-I'm an undergraduate student studying Biomedical Engineering under the Systems Design Faculty of Engineering at the University of Waterloo.<br>Currently learning full-stack development and c++ for embedded systems with a small homelab for free services loll
+I'm an undergraduate student studying Biomedical Engineering under the Systems Design Faculty of Engineering at the University of Waterloo.<br>Currently learning full-stack development and c++ for embedded systems with a small homelab on the side for free services loll
 
 ### Contact:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adam-zhang05) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zhangadam05@gmail.com) 
