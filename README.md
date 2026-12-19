@@ -1,6 +1,5 @@
-# 💫 About Me:
+# About Me:
 Hi there, I'm Adam Zhang.<br>I'm studying Biomedical Engineering under the Systems Design Faculty of Engineering at the University of Waterloo.<br>Currently learning linux, full-stack development and c++ for embedded systems.
-
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adam-zhang05) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:zhangadam05@gmail.com) 
